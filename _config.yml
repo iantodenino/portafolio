@@ -1,6 +1,8 @@
-title: "Ian Morales | Automatización Industrial, Ciencia de Datos e IA"
+title: "Portafolio Ejecutivo"
+description: "Automatización Industrial Avanzada, Ciencia de Datos e IA Aplicada"
 baseurl: "/portafolio"
 theme: minima
+header_pages: []
 collections:
   casos_uso:
     output: true
