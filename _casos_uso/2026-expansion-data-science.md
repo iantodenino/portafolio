@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: page
 title: "Estrategia de Expansión Comercial y Ecosistema de Alianzas en Ciencia de Datos"
 estatus: "En curso"
 categoria: "Estrategia y Expansión Comercial"

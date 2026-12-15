@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: page
 title: "Despliegue de Inteligencia de Negocios (BI) y Modelado Predictivo para el Sector PyME"
 estatus: "En curso"
 categoria: "Ciencia de Datos e IA Aplicada"

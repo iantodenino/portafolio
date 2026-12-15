@@ -1,4 +1,5 @@
 title: "Ian Morales | Automatización Industrial, Ciencia de Datos e IA"
+baseurl: "/portafolio"
 theme: minima
 collections:
   casos_uso:

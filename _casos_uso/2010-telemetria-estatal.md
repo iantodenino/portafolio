@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: page
 title: "Telemetría Estatal e Integración SCADA para Infraestructura Hidráulica Crítica"
 estatus: "Implementado"
 categoria: "Automatización Industrial y Telemetría"
