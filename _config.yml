@@ -1,8 +1,6 @@
-YAML
 title: "Ian Morales | Automatización Industrial, Ciencia de Datos e IA"
 theme: minima
 collections:
   casos_uso:
     output: true
     permalink: /casos/:name/
-    
